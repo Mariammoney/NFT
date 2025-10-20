@@ -1,0 +1,320 @@
+body {
+    background-color: #2b2b2b;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: fit-content;
+}
+
+.logo-text {
+    background: #ffff;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    line-height: 3%;
+    gap: 10px;
+
+}
+
+a {
+    text-decoration: none;
+    font-family: "Work Sans";
+    font-style: normal;
+    font-family: 600;
+    font-size: 16px;
+    line-height: 140%;
+    text-align: center;
+    color: #ffff;
+
+}
+
+.signUpBtn {
+    display: flex;
+    gap: 3px;
+    padding: 20px 30px;
+    background-color: #a259ff;
+    border-radius: 20px;
+
+
+}
+
+.signUpBtn-text {
+    font-family: "work Sans";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 140%;
+    text-align: center;
+    color: #ffff;
+
+}
+
+.menu {
+    display: none;
+}
+
+.nav-right {
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 830px) {
+    .nav-right {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+    }
+}
+
+.hero {
+    text-align: left;
+    padding-top: 20px;
+    padding-left: 70px;
+
+}
+h1{
+    padding-left: 70px;
+    font-family: "work sans";
+    font-weight:600 ;
+    
+}
+p{
+    padding-left: 70px;
+    font-family: Poppins sans-serif;
+    font-weight: 400;
+    
+
+}
+.getstartedbtn{
+    background-color: #a259ff;
+    width: 224px;
+    height: 60px;
+    justify-content: center;
+    border-radius: 20px;
+    padding-top: 20px 30px;
+    
+
+    
+    
+}
+.button{
+    padding-left: 70px;
+    justify-content: center;
+}
+.getstartedtext{
+    color: #ffff;
+    align-items: center;
+}
+
+
+
+    
+    
+    
+
+
+
+
+.hero-right {
+    padding-left: 70px;
+    display: flex;
+    justify-content: right;
+    align-items: right;
+    
+    
+}
+.profile{
+    padding-left: 70px;
+    background: #3b3b3b;
+    width: 510px;
+    height: 109px;
+    padding: 20px;
+    
+}
+h5{
+    font-size: 22px;
+    width: 470px;
+    height: 31px;
+    font-weight: 600;
+    line-height: 140%;
+
+    
+}
+.nobtn{
+    background: #a259ff;
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+}
+.nobtntext{
+color: #ffff;
+font-weight: 700;
+
+}
+.sls{
+    gap: 30px;
+    width: 510px;
+    height: 77px;
+    
+}
+
+
+
+
+h2 {
+    font-family: Poppins sans-serif;
+    padding-left: 70px;
+    padding-top: 100px;
+    font-weight: 700;
+}
+
+h4 {
+    padding-left: 70px;
+    font-family: Poppins sans-serif;
+    font-weight: 400;
+}
+
+.photo {
+    padding-left: 70px;
+    display: flex;
+    border-radius: 20px;
+    height: 330px;
+    width: 330px;
+    padding-top: 20px;
+    
+}
+
+.sphoto {
+    border-radius: 20px;
+    padding-left: 70px;
+    gap: 20px;
+    display: flex;
+    padding-top: 10px;
+}
+
+.mphoto{
+    padding-top: 20x;
+    padding-left: 70px;
+    border-radius: 20px;
+    height: 330px;
+    width: 330px;
+
+}
+.dphotos{
+    border-radius: 20px;
+    padding-left: 70px;
+    gap: 20px;
+    display: flex;
+    padding-top: 10px;
+}
+.lastphoto{
+     padding-top: 20x;
+    padding-left: 70px;
+    border-radius: 20px;
+    height: 330px;
+    width: 330px;
+
+}
+.lphoto{
+    border-radius: 20px;
+    padding-left: 70px;
+    gap: 20px;
+    display: flex;
+    padding-top: 10px;
+}
+.ALLPHOTOS{
+    display: flex;
+    flex-direction: row;
+}
+.profile1{
+    border-radius: 250px;
+    object-fit: cover;
+    align-items: center;
+    gap: 15px;
+    font-size: 22px;
+    font-family: "Work Sans";
+    font-weight: 600;
+}
+.profile2{
+    border-radius: 250px;
+    object-fit: cover;
+    align-items: center;
+    gap: 15px;
+    font-size: 22px;
+    font-family: "Work Sans";
+    font-weight: 600;
+}
+.profile3{
+    border-radius: 250px;
+    object-fit: cover;
+    align-items: center;
+    gap: 15px;
+    font-size: 22px;
+    font-family: "Work Sans";
+    font-weight: 600;
+    
+}
+
+h3{
+    padding-top: 30px;
+    padding-left: 70px;
+    font-family: "Work Sans";
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 120%;
+
+}
+p3{
+    padding-left: 70px;
+    font-family: "Work Sans";
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 160%;
+
+}
+.rank{
+    background-color: black;
+    border-radius: 20px;
+    border-color: #a259ff;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    text-align: center;
+    width: 247px;
+    height: 60px;
+    
+}
+.ranktext{
+    color: #ffff;
+    align-items: center;
+    font-size: 16px;
+    line-height: 160%;
+}
+     
+
+
+
+
+
+    
+    
+
+
+    
+    
+    
+    
